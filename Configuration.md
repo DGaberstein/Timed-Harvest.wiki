@@ -1,8 +1,4 @@
-# Configuration
-
-Timed Harvest uses a JSON config file at `config/timed-harvest.json`.
-
-## Example Configuration
+# Example Configuration
 
 ```json
 {
@@ -23,3 +19,22 @@ Timed Harvest uses a JSON config file at `config/timed-harvest.json`.
   "warnBeforeResetMinutes": [60, 30, 10, 5, 1],
   "kickPlayersOnReset": true
 }
+
+## Configuration Options
+
+|--------------------------|---------|---------------------------------------------------------------------------------|
+| Field                    | Type    | Description                                                                     |
+|--------------------------|---------|---------------------------------------------------------------------------------|
+| `worldId`                | String  | Unique identifier for the world                                                 |
+| `dimensionName`          | String  | Dimension identifier (e.g., `timed_harvest:resource`)                           |
+| `resetIntervalHours`     | Number  | Hours between automatic resets                                                  |
+| `worldType`              | String  | World type (`minecraft:overworld`, `minecraft:the_nether`, `minecraft:the_end`) |
+| `seed`                   | Number  | World seed (0 = auto-generate unique seed)                                      |
+| `generateStructures`     | Boolean | Generate structures (villages, temples, etc.)                                   |
+| `worldBorderSize`        | Number  | World border diameter in blocks (0 = no border)                                 |
+| `enabled`                | Boolean | Whether this world is active                                                    |
+| `enableAutoReset`        | Boolean | Global toggle for automatic resets                                              |
+| `notifyPlayersOnReset`   | Boolean | Send broadcast messages on reset                                                |
+| `warnBeforeResetMinutes` | Array   | List of times (in minutes) to warn before reset                                 |
+| `kickPlayersOnReset`     | Boolean | Teleport players out before reset                                               |
+|--------------------------|---------|---------------------------------------------------------------------------------|
