@@ -19,10 +19,10 @@
   "warnBeforeResetMinutes": [60, 30, 10, 5, 1],
   "kickPlayersOnReset": true
 }
+```
 
 ## Configuration Options
 
-|--------------------------|---------|---------------------------------------------------------------------------------|
 | Field                    | Type    | Description                                                                     |
 |--------------------------|---------|---------------------------------------------------------------------------------|
 | `worldId`                | String  | Unique identifier for the world                                                 |
@@ -37,4 +37,3 @@
 | `notifyPlayersOnReset`   | Boolean | Send broadcast messages on reset                                                |
 | `warnBeforeResetMinutes` | Array   | List of times (in minutes) to warn before reset                                 |
 | `kickPlayersOnReset`     | Boolean | Teleport players out before reset                                               |
-|--------------------------|---------|---------------------------------------------------------------------------------|
